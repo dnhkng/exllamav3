@@ -1,6 +1,11 @@
 
 # <img src="doc/cat.png" width="40"> ExLlamaV3
 
+**Fork note (Layer Duplication / aarch64):** This fork adds experimental layer duplication support
+via `layer_map` (virtual block indices + KV cache override) for weight‑sharing relayers, updates
+autosplit to honor `layer_map`, and guards AVX2‑only paths on non‑x86 (e.g., aarch64).
+See upstream for the canonical version. Changes are intended for research and may be rough.
+
 ExLlamaV3 is an inference library for running local LLMs on modern consumer GPUs. Headline features:
 
 - New [EXL3](doc/exl3.md) quantization format based on QTIP
